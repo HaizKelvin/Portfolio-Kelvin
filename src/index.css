@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;750&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Cinzel", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-gold-50: #fbf9f1;
+  --color-gold-100: #f4ecce;
+  --color-gold-200: #e8d89c;
+  --color-gold-300: #dab961;
+  --color-gold-400: #cf9b33;
+  --color-gold-505: #c28120; /* custom warm gold */
+  --color-gold-500: #d4af37; /* Metallic Gold standard */
+  --color-gold-600: #b08d26;
+  --color-gold-700: #8c6d1a;
+  --color-gold-800: #674e11;
+  --color-gold-900: #4a380a;
+}
+
+/* Custom scrollbar to keep layout highly premium */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #1c1917;
+  border: 2px solid #000000;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #000000;
+  color: #ffffff;
+}
+
